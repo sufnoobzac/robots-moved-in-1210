@@ -146,7 +146,7 @@ Dropped: #16 (sleep/equivalence fuzzy), #20 (off everyday object), #27 (vacuum-a
 
 `The robot coffee maker brews when I walk in; I walk in when the robot coffee maker brews.`
 
-**Counts:** chars 88, bytes 88, ASCII, no newline.
+**Counts:** chars 89, bytes 89, ASCII, no newline.
 
 ## Halal check
 
