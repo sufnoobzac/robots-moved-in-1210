@@ -151,3 +151,72 @@ Dropped: #16 (sleep/equivalence fuzzy), #20 (off everyday object), #27 (vacuum-a
 ## Halal check
 
 No gambling, alcohol, riba, astrology, religion mockery, vulgarity, brands, or judge-directed text. Domestic deadpan only.
+
+## Reviewer pass 1
+
+**Brief:** Replace mirror/puzzle coffee line with setup→turn jokes; harsh bar on C3/C4; no crowded vacuum/tenant/guest/performance-review themes; no mirrored sentences; aim &lt;120 chars.
+
+### 15 new candidates (R1–R15)
+
+| ID | Joke | chars |
+|----|------|-------|
+| R1 | I pressed lobby on the elevator; it opened on parking because the building robot had already clocked me out. | 108 |
+| R2 | The smart lock let me in after I held a smile for the hallway bot's morning attendance photo. | 93 |
+| R3 | My car warmed the seats at six while I was still in bed because the commute robot had punched in for me. | 104 |
+| R4 | I set the toaster to light; it served charcoal because the breakfast robot had already held the vote. | 101 |
+| R5 | The kettle boiled itself for the one sip the hydration robot schedules between my meetings and regrets. | 103 |
+| R6 | I opened the fridge for leftovers; the beep meant I was browsing snacks without an approved meal pass. | 102 |
+| R7 | I turned the thermostat to seventy-two; it turned me to sixty-eight and sent my hoodie in first. | 96 |
+| R8 | The lawn robot mowed the word LATER across my yard so I'd stop calling Saturday mine. | 85 |
+| R9 | The grocery app replaced my ice cream with kale after the fridge reported last night's cereal truce. | 100 |
+| R10 | The doorbell rang at dinner; a delivery bot needed a signature on tonight's chore manifest. | 91 |
+| R11 | My alarm still labels seven a.m.; the wake robot relabeled it optional until I thank the calendar. | 98 |
+| R12 | I hit snooze once; the robot alarm sold my sleep to next month as a wellness trial. | 83 |
+| R13 | The microwave killed my soup at ninety seconds because the lunch bot declared grief carbs out of stock. | 103 |
+| R14 | The washing machine finished my load and added a rinse called stop buying shirts that yell at spin. | 99 |
+| R15 | I reached for my keys, but the car had already left to keep the commute from writing me up for lateness. | 104 |
+
+**CUR (incumbent):** The robot coffee maker brews when I walk in; I walk in when the robot coffee maker brews. (89 chars)
+
+### Harsh smile test (notes)
+
+- **CUR:** Clever, not a laugh; reads as logic puzzle; takeover implied only via loop (reject C4/C3 for paid tier).
+- **R8:** Witty, twist mild; smile is a smirk not a laugh.
+- **R11–R12:** Alarm beats getting crowded in field tone; calendar/thank is busier.
+- **R6:** Meal pass is fun but bureaucratic beat needs an extra blink.
+- **R1/R2/R3:** First-read smile; concrete “you’re managed” turn.
+
+### Pairwise (judge order, margin 1–5)
+
+| A | B | Deciding criterion | Winner | margin | reason |
+|---|---|-------------------|--------|--------|--------|
+| R3 | R2 | C4 | **R3** | 3 | Car seats + “punched in for me” lands faster than smiling for photo (both funny; commute image wins first read). |
+| R1 | R3 | C4 | **R1** | 4 | Wrong floor (parking) is instant misdirection; bed/car warmth is vivid but punishes one beat later. |
+| R1 | R4 | C3 | **R1** | 4 | Toaster vote/charcoal is template-adjacent; clocked-out elevator is specific. |
+| R1 | R10 | C3 | **R1** | 3 | Chore manifest is cute; misrouted elevator is sharper consequence. |
+| R1 | R9 | C3 | **R1** | 2 | Kale/truce is relatable but less surprising than end-of-shift routing. |
+| R1 | CUR | C4 | **R1** | 5 | CUR is puzzle not punchline; R1 gets a stranger smile. |
+| R3 | CUR | C3 | **R3** | 5 | CUR mirror; R3 names takeover (robot punched in for human). |
+| R2 | CUR | C4 | **R2** | 5 | Attendance smile beats symmetry puzzle. |
+| R1 | R7 | C4 | **R1** | 2 | Thermostat/hoodie fun; elevator wrong-destination turn is cleaner joke shape. |
+| R1 | R15 | C3 | **R1** | 2 | Both commute; R1 avoids “writing me up” HR-adjacent phrasing. |
+
+**Pass winner:** **R1** (elevator → parking, already clocked out).
+
+### vs incumbent
+
+**R1 beats CUR** on C4 (overwhelming), then C3/C2: explicit building robot ends your day; specific elevator routine; takeover is the punch, not an inference.
+
+### Final line after pass 1 (matches `main.ts` post-revision)
+
+`I pressed lobby on the elevator; it opened on parking because the building robot had already clocked me out.`
+
+**Counts:** chars 108, bytes 108, ASCII, no newline.
+
+### Top 5 after pass 1 (vs R1)
+
+1. **CUR (coffee mirror)** — Loses C4/C3; puzzle not joke; margin 5.
+2. **R3 (car seats / commute punched in)** — Loses C4; strong but slower turn than wrong floor; margin 4.
+3. **R2 (smart lock / smile attendance)** — Loses C4 to R1; vivid, slightly narrower than elevator punch; margin 3 (when R2 vs R1 compared in triangle via R3).
+4. **R7 (thermostat sends hoodie in first)** — Loses C4; funny image, weaker misdirection; margin 2 vs R1.
+5. **R9 (ice cream → kale / cereal truce)** — Loses C3; snack audit relatable but twist softer; margin 2 vs R1.
