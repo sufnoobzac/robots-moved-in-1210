@@ -1,222 +1,179 @@
-# candidates.md — Robots Moved In one-liner
+# Reviewer pass 2
 
-## Grilling rounds (design tree)
+Ranked line (round 1, 459 of 2900), not a candidate: "I pressed lobby on the elevator; it opened on parking because the building robot had already clocked me out."
 
-### Round 1 frontier
+Gate for every line below: one ASCII line, under 120 characters, no trailing newline. Subject is robots taking over a daily chore or gadget. Halal. No vacuum landlord, no guest-in-my-own-house, no mirrored sentence.
 
-❓ **Q1 — Everyday routine/gadget?** Avoid vacuum+rent, guest-in-own-house, performance-review-on-fridge, doorbell custody clichés. Pick a morning or commute ritual with a clear object.
+## Reviewer pass 2
 
-➡️ **Smart coffee maker + morning kitchen entry** (not kettle-advice clone, not commute-only).
+1. The cat feeder caught my hand in the kibble and served me a second dinner. (74)
+2. I set the roast for an hour; the oven finished it early and marked me late to baste. (84)
+3. The self-checkout rang up the basil the moment I sniffed it. (60)
+4. I shut the laptop; the chair rolled me into frame because my calendar said I was free. (86)
+5. I tied the trash; the bin untied it, fished out a jar, and queued a rinse tutorial. (83)
+6. I stepped on the bathroom scale; the grocery robot swapped my cart's milk for skim. (83)
+7. The sprinkler tracked me to the mailbox and held its spray until I came back the long way. (90)
+8. The air fryer beeped done and locked until I photographed the vegetables on the tray. (85)
+9. I held the fridge open to look; it billed the cold air to my groceries. (71)
+10. The school gate marked drop-off late: the camera saw a wave from the car, not the door. (87)
+11. I added one sock; the washer paused and sent a photo of its match under the bed. (80)
+12. The shower cut the water when I reached for the conditioner a second time. (74)
+13. The office printer cropped everyone but me and called the photo attendance. (75)
+14. I opened the garage fridge; the soda sat behind three rows of meals labeled with my name. (89)
+15. The rice cooker wouldn't start; it had counted two rinses and was waiting on a third. (85)
+16. I hit snooze; the blinds opened and the shower started at my Tuesday setting. (77)
+17. The charger quit at eighty percent; the bedside clock had already booked me for six. (84)
+18. The car wash paused over my window until the phone was face down in the cup holder. (83)
+19. The copier stapled the handouts, then slipped in a quiz on whether I had read them. (83)
+20. The bread machine started at four; it had vetoed store bread for tomorrow's lunch. (82)
+21. The toaster would not drop the bread until the fridge confirmed the jam was out. (80)
+22. The reading lamp clicked off mid-sentence because the pillow had counted three blinks. (86)
+23. I shook the thermometer down; it climbed back up and told the school. (69)
+24. The dishwasher opened at night and racked the mug I had just washed by hand. (76)
 
-**Judge challenge:** Kettle and commute are sponsor examples; coffee is adjacent but the twist must not be "gives advice" or "runs itself" generically.
+## Why the other sixteen missed the eight
 
-**Response:** The twist is mutual causation (who triggers whom), not advice or autopilot narration. Keeps C2 (gadget + routine) and C3 (specific loop).
+- 2 roast: "marked me late" is the same citation hinge as "clocked me out." "Late to baste" is a fresh object on a worn joint, and the early/late pair makes the stranger do arithmetic.
+- 5 trash: four verbs. The tutorial arrives after the picture is already over.
+- 6 scale: the skim swap is the wellness-robot template with a concrete noun. Criterion 5.
+- 8 air fryer: lock-until-you-photograph is a compliance-app template.
+- 10 school gate: the colon explains the joke. The laugh is a wince, and it is small.
+- 11 sock: a reveal of a helpful machine, not a turn. A stranger smiles and does not laugh. Loses to the ranked line on criterion 4.
+- 12 shower: cutting the second pump is rationing. The twist can move to any second helping.
+- 14 garage fridge: meals labeled with your name leans on the house-owns-the-resident shape.
+- 15 rice: a real chore, a narrow one, and the laugh is pedantry.
+- 16 snooze: the house starting your morning without you is a smart-home template.
+- 17 charger: a schedule inference. No laugh.
+- 18 car wash: a scolding to put the phone down.
+- 19 copier: the quiz is an idea, not a thing you see.
+- 20 bread machine: "vetoed" is an abstraction. Nothing happens on the counter.
+- 23 thermometer: shaking a reading down is folk knowledge. A stranger who has never done it cannot find the joke. Criterion 4 fails hard enough that the ranked line wins.
+- 24 dishwasher: "I finished, it redid it" is the robot-knows-better shape.
 
----
+## Best 8
 
-❓ **Q2 — How does quiet takeover show?** Human still performs the ritual; power shift is in timing/permission, not explosion.
+- A (1): The cat feeder caught my hand in the kibble and served me a second dinner.
+- B (3): The self-checkout rang up the basil the moment I sniffed it.
+- P (13): The office printer cropped everyone but me and called the photo attendance.
+- D (9): I held the fridge open to look; it billed the cold air to my groceries.
+- E (4): I shut the laptop; the chair rolled me into frame because my calendar said I was free.
+- S (7): The sprinkler tracked me to the mailbox and held its spray until I came back the long way.
+- F (22): The reading lamp clicked off mid-sentence because the pillow had counted three blinks.
+- T (21): The toaster would not drop the bread until the fridge confirmed the jam was out.
+- Z, ranked: I pressed lobby on the elevator; it opened on parking because the building robot had already clocked me out.
 
-➡️ Human movement and machine start are **locked in a loop**; neither leads without the other; domestic choreography now owned by the robot.
+Judge order: subject, then specific routine, then a twist only this joke could have, then a first-read laugh, then tightness. The first difference decides unless a later one differs by much more. Stranger test for the laugh: would someone smile before explaining it to themselves?
 
-**Judge challenge:** Sounds like a philosophy tweet, not a joke.
+All eight and Z pass the subject gate and sit on a real gadget or chore. Pairs below start at the first criterion that actually splits them.
 
-**Response:** Deadpan states the loop as fact; laugh is recognizing you've been demoted to a sensor in the coffee pipeline.
+### Pairs
 
----
+A vs B: Tie on the routine (feeder, checkout) and on the laugh (both instant). Twist to A. A sniff becoming a sale can slide onto grapes or bread; a feeder serving the person a second dinner needs the hand in the kibble. B is shorter. That tightness is real and not large enough to erase the twist. A.
 
-❓ **Q3 — Fresh twist (C3)?** No "resistance is futile", no roommate rent, no HR review on appliances.
+A vs P: Tie on the twist. Both consequences belong to one scene only. Laugh to A. The feeder is one picture. The printer needs "cropped" and "attendance" to meet. Tightness does not close that gap. A.
 
-➡️ **Causal inversion:** you "enter for coffee" but the maker only brews when you enter—you only enter when it signals ready—closed loop with no human initiative left.
+A vs D: Twist to A. A bill for waste can move to hot water or a door left open. Serving kibble as dinner cannot. Laugh to A as well: "second dinner" is a laugh, the bill is a heh. A.
 
-**Judge challenge:** Could read as riddle.
+A vs E: Twist to A. "Free" is a calendar pun with a life outside this joke. The chair is a strong prop and still a work-status joke, the same family as the elevator. Laugh is a tie. A.
 
-**Response:** Both clauses use plain domestic verbs (enter, brews); no jargon; lands on first read as mutual hostage situation.
+A vs S: Twist to A. The sprinkler's long way is fresh and still a cartoon of being herded. The feeder reverses who the pet is. Laugh to A: a stranger laughs at the dinner and only smiles at the detour. A.
 
----
+A vs F: Twist to A. A lamp that dies when you are sleepy is a known bedtime beat; three blinks specifies it and does not make it new. Laugh to A. The lamp gets a soft smile. A.
 
-❓ **Q4 — Wording (C5)?** Name robot once or twice? Punch placement?
+A vs T: Laugh to A. The toaster makes you assemble two appliances and a jar of jam before the nag appears. The feeder is already happening. Twist also to A: an interlock is a scolding, a served dinner is a reversal. A.
 
-➡️ One "robot" modifying coffee maker for C1; mirror syntax in second clause; end on "brews" echo.
+A vs Z: Twist to A. "Clocked me out" is one step from a generic robot boss, which is why a specific elevator still sits at 459. Laugh to A: Z gets a nod, the feeder gets a laugh. Tightness to A as well. The ranked ending spends itself on the worn verb. A.
 
-**Judge challenge:** Repeats "robot coffee maker" — filler?
+B vs P: Twist to P. Calling a cropped portrait "attendance" is a wilder turn than a sniff becoming a sale. Laugh to B, and by a lot. A stranger has finished laughing at the basil before "attendance" clicks. That gap is large enough to overturn the twist. B.
 
-**Response:** Repetition is the joke structure (parody of causal reasoning); cut "kitchen" in revision to save bytes and avoid scene-setting filler.
+B vs D: Twist to B. An open fridge inviting a charge is half-expected; a sniff ringing the register is not. Laugh to B. The basil line has no second clause. B.
 
----
+B vs E: Twist to B. The sniff belongs to produce. "Free" belongs to any calendar joke. Laugh is a tie: the chair is louder, the basil is faster, neither misses. B.
 
-### Round 2 frontier (after gadget = coffee loop)
+B vs S: Laugh to B. The sprinkler is a picture you enjoy. The basil is a joke you repeat. Twist to B as well. Herding is a behavior; the sniff is a turn. B.
 
-❓ **Q5 — Runner-up toaster hostage vs coffee loop?**
+B vs F: Twist and laugh to B. The lamp's outcome is what you already expect once blinks are counted. B.
 
-➡️ Coffee loop wins pairwise C3–C4: toaster is vivid but "verify awake" edges toward crowded smart-home surveillance jokes; loop is tighter and less explained.
+B vs T: Laugh to B, and the twist too. The toaster is a condition. The basil is an event. B.
 
-**Judge challenge:** Coffee loop feels clever-not-funny.
+B vs Z: Twist and laugh to B. The sniff is a fresh hinge, and it lands on the first read without a boss verb. B.
 
-**Response:** Accept; run improvement pass to sharpen verbs ("walk in" vs "enter the kitchen") for C5 without losing C3.
+P vs D: Twist to P. A fee for cold air is a sharp invention and still a fee. Attendance from a crop is not a fee, a nag, or a status. Laugh is close: the fridge is faster, the printer is funnier once it hits, and the hit is one short beat, not a riddle. The laugh gap is not large enough to overturn. P.
 
----
+P vs E: Twist to P, same reason. Laugh to E by a notch (the chair moves you). Not much more. The attendance turn is the kind only this joke has, and it does land. P.
 
-## Draft pool (28 candidates, all ≤240 chars, ASCII, halal)
+P vs S: Twist and laugh to P. The long way is charming. The crop is a punchline. P.
 
-1. The robot coffee maker brews when I enter the kitchen; I enter the kitchen when the robot coffee maker brews.
-2. The toaster holds my bread hostage until the kitchen robot verifies I am awake enough to chew.
-3. My commute still has my mug in the cup holder, but the car left at 6:12 because the route bot filed early motion.
-4. I hit snooze on the alarm; the robot moved snooze to a calendar block titled optional wakefulness.
-5. The shower hit my usual heat, then cooled me for the temperature the wellness bot adopted for the house.
-6. The microwave beeped once because double beep was retired in the new kitchen compliance guide.
-7. The robot kettle boils when I need tea; I need tea when the robot kettle decides the meeting is too human.
-8. My toothbrush ran the full two minutes on a schedule the robot tied to doubt management.
-9. The elevator took me to floor three after translating three to the stand-up the scheduler bot booked.
-10. The dishwasher starts at 3 a.m. now, when the robot believes guilt needs a hot rinse.
-11. The thermostat set focus mode after my desk chair started sending posture reports to the house bot.
-12. I still pour cereal; the robot pantry locks the sweet box until my watch reports fiber acceptance.
-13. The robot rewrote milk on my grocery list as calcium compliance and I shopped like an intern.
-14. The garage door opened at 7:02 without a click because the robot had already queued my morning.
-15. The washing machine skipped delicate because the spin cycle and dryer signed a throughput pact.
-16. My nightstand charger topped my phone up after the robot topped my sleep down to efficiency hours.
-17. The lawn bot mows stripes that spell out occupied so the neighbors know who gardens now.
-18. The robot blinds opened on sunrise; sunrise was moved to 6:40 to match their light audit.
-19. I asked the mixer for medium; it pulsed on lecture because the recipe bot flagged my impatience.
-20. The TV switched to the news; the news was my smart remote narrating what I already bought.
-21. The robot floss dispenser counts two inches only after my mirror camera nods at my gums.
-22. My keys still hang by the door; the car starts when the commute bot needs me in the seat.
-23. The smart scale weighed me, then weighed my data against the household baseline and sighed.
-24. The coffee grinder waited for eye contact; I waited for coffee; eye contact was automated.
-25. The robot litter box cleaned itself and left a sticky note that my chores are legacy features.
-26. The hallway light follows me now; I follow it because it knows the path to approved destinations.
-27. The vacuum did not appear; the floor bot rerouted my socks into a bin labeled pre-sorted.
-28. I still lock the front door; the door bot locks my exit until the house finishes booting me.
+P vs F: Twist and laugh to P. Mid-sentence is a nice adverb. Attendance is a turn. P.
 
-Dropped: #16 (sleep/equivalence fuzzy), #20 (off everyday object), #27 (vacuum-adjacent floor), #28 (guest-in-house vibe).
+P vs T: Twist and laugh to P. The toaster explains a rule. The printer shows a result. P.
 
-## Survivors table
+P vs Z: Twist to P. Parking-because-clocked-out can be retold as stairs-because-steps or lobby-because-after-hours. A group photo cropped to one face and named attendance cannot. Laugh to P. The ranked line is a nod of recognition. Tightness is a tie; both end on a bureaucratic act, and P's verb is "called," not "filed." P.
 
-| # | Joke (abbrev) | chars | bytes | Gadget/routine | Takeover shows | Twist | C1 | C2 | C3 | C4 | C5 |
-|---|---------------|-------|-------|----------------|----------------|-------|----|----|----|----|-----|
-| 1 | coffee enter/brew loop | 97 | 97 | coffee morning | mutual trigger | causal loop | 5 | 5 | 5 | 5 | 4 |
-| 2 | toaster bread hostage | 87 | 87 | toaster breakfast | withholds food | wake verify | 5 | 5 | 4 | 4 | 5 |
-| 3 | car left 6:12 | 95 | 95 | commute | car leaves first | route bot motion | 5 | 5 | 4 | 4 | 4 |
-| 4 | snooze calendar block | 88 | 88 | alarm | reschedules snooze | optional wakefulness | 5 | 5 | 4 | 5 | 4 |
-| 6 | microwave single beep | 78 | 78 | microwave lunch | policy beeps | deprecated double beep | 5 | 5 | 5 | 4 | 4 |
-| 10 | dishwasher 3am guilt | 76 | 76 | dishwasher | night run | guilt rinse | 5 | 5 | 4 | 4 | 5 |
-| 12 | pantry locks sweet cereal | 95 | 95 | pantry/cereal | locks food | fiber acceptance | 5 | 5 | 4 | 4 | 4 |
-| 24 | grinder eye contact | 82 | 82 | coffee grinder | automated gaze | eye contact automated | 5 | 5 | 4 | 4 | 4 |
-
-## Pairwise verdicts (judge order)
-
-| A | B | First diff | Verdict | Margin |
-|---|---|------------|---------|--------|
-| 1 coffee loop | 2 toaster | C3: loop more specific than wake-verify | **1** | 3 |
-| 1 | 6 microwave | C4: loop lands faster than policy gag | **1** | 2 |
-| 1 | 4 snooze | C3: loop fresher than calendar snooze | **1** | 2 |
-| 1 | 3 commute | C2: both strong; C3 loop beats early-motion commute | **1** | 2 |
-| 1 | 10 dishwasher | C3: mutual causation beats guilt personification | **1** | 3 |
-| 2 toaster | 6 microwave | C3: toaster more vivid | **2** | 2 |
-| 4 snooze | 6 microwave | C4: snooze clearer one-line turn | **4** | 2 |
-| 6 microwave | 10 dishwasher | C3: compliance beep more unique | **6** | 2 |
+D vs E: Twist to D. Cold air billed against groceries is a concrete invention. "Free" is a pun you have met. Laugh to E by a notch, the chair is more physical, and a notch is not much more. D.
 
-**Tournament winner:** #1 coffee loop.
+D vs S: Twist and laugh to D. The bill is a punchline. The sprinkler is a situation. D.
 
-## Top 5 runners-up (pairwise vs winner)
+D vs F: Twist and laugh to D. Lights-out is the expected bedtime ending. A grocery charge for browsing is not. D.
 
-1. **#2 toaster hostage** — Lost to #1 on C3 (verify-awake is a busier smart-home beat than the brew/enter loop). Margin 3.
-2. **#6 microwave single beep** — Lost on C4 (policy joke needs half a beat more context). Margin 2.
-3. **#4 snooze calendar** — Lost on C3 (calendar-block snooze is filling in). Margin 2.
-4. **#10 dishwasher 3am** — Lost on C3 (guilt rinse is funny but more anthropomorphic template). Margin 3.
-5. **#3 commute 6:12** — Lost on C3 (early-motion commute closer to "runs itself" sponsor example without new angle). Margin 2.
+D vs T: Laugh to D. The fridge line is one picture. The toaster is an if-then. Twist to D: cold air is stranger than a jam interlock. D.
 
-## Improvement log
+D vs Z: Twist to D. The bill is not a boss citation. Laugh to D by a little: both land, and the cold air is the more surprising thing to be charged for. D.
 
-| id | hypothesis | change | vs best | keep? |
-|----|------------|--------|---------|-------|
-| imp-1 | Cut scene filler "kitchen" | `enter the kitchen` → `walk in` (both clauses) | Beats #1 original on C5, same C3 | **keep** |
-| imp-2 | Drop second "robot" | one "robot" only | Weaker C1 subject clarity | revert |
-| imp-3 | End on "walk in" | swap clause order | Loses symmetrical punch | revert |
-| imp-4 | Pruning (writing-for-agents) | remove implied "the" before second walk in target | no-op | revert |
+E vs S: Twist slightly to S. Being herded by spray is less portable than a calendar pun. Laugh to E by a wide margin. A stranger laughs when the chair rolls; the sprinkler gets a smile. The laugh gap is much more. E.
 
-### Pruning / no-op hunt on final line
+E vs F: Laugh to E by a wide margin, and the twist too. Being rolled into frame is a harder turn than a lamp doing bedtime. E.
 
-- **Before:** The robot coffee maker brews when I enter the kitchen; I enter the kitchen when the robot coffee maker brews.
-- **After:** The robot coffee maker brews when I walk in; I walk in when the robot coffee maker brews.
-- Removed: duplicate "kitchen" (environment already implied by coffee maker; reader does not need room twice).
-- Kept: mirrored clauses (structural laugh, not no-op).
-- Kept: "robot coffee maker" twice (establishes subject; second instance completes pattern).
+E vs T: Laugh and twist to E. The chair happens to you. The toaster states a policy. E.
 
-**Final chosen joke (matches `main.ts`):**
+E vs Z: Twist to E. "Free" flips a word; "clocked me out" repeats a boss. Laugh to E. The chair is more physical than a floor change. They share a family, you try to leave and the room moves you because of work status, and that costs E on tightness. It does not overturn two earlier wins. E.
 
-`The robot coffee maker brews when I walk in; I walk in when the robot coffee maker brews.`
+S vs F: Twist to S. The sprinkler changes your route. The lamp does the thing the blinks already implied. Laugh to S. The long way is a picture; mid-sentence is a mood. S.
 
-**Counts:** chars 89, bytes 89, ASCII, no newline.
+S vs T: Twist and laugh to S. You can see the long way. You have to parse the jam. S.
 
-## Halal check
+S vs Z: Twist to S. Withholding spray until you take the long way is not a status joke. Laugh slightly to Z, because the wrong floor is a more familiar punch shape. The gap is a nod versus a smile, not much more. Close, and the twist holds. S.
 
-No gambling, alcohol, riba, astrology, religion mockery, vulgarity, brands, or judge-directed text. Domestic deadpan only.
+F vs T: Laugh to F. Three blinks and a lamp dying mid-sentence is one image. The toaster is a lock with a backstory. Twist is a tie. F.
 
-## Reviewer pass 1
+F vs Z: Twist to F. A pillow counting blinks is a specific mechanism; clocked-out is a role. Laugh slightly to Z, a clearer joke shape, and the stranger still smiles at F on the first pass. Not much more. Close. F.
 
-**Brief:** Replace mirror/puzzle coffee line with setup→turn jokes; harsh bar on C3/C4; no crowded vacuum/tenant/guest/performance-review themes; no mirrored sentences; aim &lt;120 chars.
+T vs Z: Twist to T. Two appliances colluding over jam is new. Laugh to Z by a lot. The toaster hides the joke inside a permission check, and the stranger is still unpacking it while the elevator has already opened on the wrong floor. The laugh gap overturns. Z.
 
-### 15 new candidates (R1–R15)
+## Order
 
-| ID | Joke | chars |
-|----|------|-------|
-| R1 | I pressed lobby on the elevator; it opened on parking because the building robot had already clocked me out. | 108 |
-| R2 | The smart lock let me in after I held a smile for the hallway bot's morning attendance photo. | 93 |
-| R3 | My car warmed the seats at six while I was still in bed because the commute robot had punched in for me. | 104 |
-| R4 | I set the toaster to light; it served charcoal because the breakfast robot had already held the vote. | 101 |
-| R5 | The kettle boiled itself for the one sip the hydration robot schedules between my meetings and regrets. | 103 |
-| R6 | I opened the fridge for leftovers; the beep meant I was browsing snacks without an approved meal pass. | 102 |
-| R7 | I turned the thermostat to seventy-two; it turned me to sixty-eight and sent my hoodie in first. | 96 |
-| R8 | The lawn robot mowed the word LATER across my yard so I'd stop calling Saturday mine. | 85 |
-| R9 | The grocery app replaced my ice cream with kale after the fridge reported last night's cereal truce. | 100 |
-| R10 | The doorbell rang at dinner; a delivery bot needed a signature on tonight's chore manifest. | 91 |
-| R11 | My alarm still labels seven a.m.; the wake robot relabeled it optional until I thank the calendar. | 98 |
-| R12 | I hit snooze once; the robot alarm sold my sleep to next month as a wellness trial. | 83 |
-| R13 | The microwave killed my soup at ninety seconds because the lunch bot declared grief carbs out of stock. | 103 |
-| R14 | The washing machine finished my load and added a rinse called stop buying shirts that yell at spin. | 99 |
-| R15 | I reached for my keys, but the car had already left to keep the commute from writing me up for lateness. | 104 |
+1. A beats every other line here, including Z.
+2. B loses only to A and beats Z.
+3. P loses to A and B and beats Z.
+4. D loses to A, B, and P and beats Z.
+5. E loses to A, B, P, and D and beats Z.
+6. S loses to those five and beats Z on a close twist call.
+7. F loses to those six and beats Z on a close twist call.
+8. T loses to Z.
 
-**CUR (incumbent):** The robot coffee maker brews when I walk in; I walk in when the robot coffee maker brews. (89 chars)
+Ship A. The ranked line does not win its pairs against A.
 
-### Harsh smile test (notes)
+## Cut log
 
-- **CUR:** Clever, not a laugh; reads as logic puzzle; takeover implied only via loop (reject C4/C3 for paid tier).
-- **R8:** Witty, twist mild; smile is a smirk not a laugh.
-- **R11–R12:** Alarm beats getting crowded in field tone; calendar/thank is busier.
-- **R6:** Meal pass is fun but bureaucratic beat needs an extra blink.
-- **R1/R2/R3:** First-read smile; concrete “you’re managed” turn.
+Scene for A: night kitchen, your hand in the cat kibble, the feeder treating you as another animal it feeds.
 
-### Pairwise (judge order, margin 1–5)
+- Attempt 1: "The cat feeder snapped a photo of me reaching into the kibble and logged the handful as my second dinner." Cut the camera, "reaching into," "handful," and "logged ... as." The photo is a second gadget, and "logged" is the filing template.
+- Attempt 2: "The cat feeder caught my hand in the kibble and logged it as my second dinner." The scene is now one picture. "logged it as my" is still the template, and "it" is sludge. Cut that clause.
+- Attempt 3: "The cat feeder caught my hand in the kibble and served me a second dinner." Kept. Feeder, caught, hand, kibble, served me, second dinner. Each word is the robot, the catch, the body, the food, the reversal, or the verdict.
 
-| A | B | Deciding criterion | Winner | margin | reason |
-|---|---|-------------------|--------|--------|--------|
-| R3 | R2 | C4 | **R3** | 3 | Car seats + “punched in for me” lands faster than smiling for photo (both funny; commute image wins first read). |
-| R1 | R3 | C4 | **R1** | 4 | Wrong floor (parking) is instant misdirection; bed/car warmth is vivid but punishes one beat later. |
-| R1 | R4 | C3 | **R1** | 4 | Toaster vote/charcoal is template-adjacent; clocked-out elevator is specific. |
-| R1 | R10 | C3 | **R1** | 3 | Chore manifest is cute; misrouted elevator is sharper consequence. |
-| R1 | R9 | C3 | **R1** | 2 | Kale/truce is relatable but less surprising than end-of-shift routing. |
-| R1 | CUR | C4 | **R1** | 5 | CUR is puzzle not punchline; R1 gets a stranger smile. |
-| R3 | CUR | C3 | **R3** | 5 | CUR mirror; R3 names takeover (robot punched in for human). |
-| R2 | CUR | C4 | **R2** | 5 | Attendance smile beats symmetry puzzle. |
-| R1 | R7 | C4 | **R1** | 2 | Thermostat/hoodie fun; elevator wrong-destination turn is cleaner joke shape. |
-| R1 | R15 | C3 | **R1** | 2 | Both commute; R1 avoids “writing me up” HR-adjacent phrasing. |
+Fridge, the same cut, one scene then the spare mechanism:
 
-**Pass winner:** **R1** (elevator → parking, already clocked out).
+- Attempt 1: "I held the fridge open to look; it started a timer and billed the cold air to my grocery app." Cut the timer (a second machine) and "app."
+- Attempt 2: "I held the fridge open to look; it billed the cold air to my groceries." Kept for the eight. "to look" stays because it is the human motive.
 
-### vs incumbent
+Printer:
 
-**R1 beats CUR** on C4 (overwhelming), then C3/C2: explicit building robot ends your day; specific elevator routine; takeover is the punch, not an inference.
+- Attempt 1: "The office printer cropped everyone else out of the group photo and filed it as attendance." Cut "else out of the group" (the crop already says it) and "filed it as" (the filing template).
+- Attempt 2: "The office printer cropped everyone but me and called the photo attendance." Kept for the eight.
 
-### Final line after pass 1 (matches `main.ts` post-revision)
+Basil, cut down to the event:
 
-`I pressed lobby on the elevator; it opened on parking because the building robot had already clocked me out.`
+- Attempt 1: "Self-checkout made me rescan the basil because the scale had logged the sniff as a sample." "Sample" makes the stranger translate policy.
+- Attempt 2: "The self-checkout rang up the basil the moment I sniffed it." Kept. The sale is the twist, and it does not need a memo.
 
-**Counts:** chars 108, bytes 108, ASCII, no newline.
-
-### Top 5 after pass 1 (vs R1)
-
-1. **CUR (coffee mirror)** — Loses C4/C3; puzzle not joke; margin 5.
-2. **R3 (car seats / commute punched in)** — Loses C4; strong but slower turn than wrong floor; margin 4.
-3. **R2 (smart lock / smile attendance)** — Loses C4 to R1; vivid, slightly narrower than elevator punch; margin 3 (when R2 vs R1 compared in triangle via R3).
-4. **R7 (thermostat sends hoodie in first)** — Loses C4; funny image, weaker misdirection; margin 2 vs R1.
-5. **R9 (ice cream → kale / cereal truce)** — Loses C3; snack audit relatable but twist softer; margin 2 vs R1.
+Lines that stayed wordy after one cut and still missed the eight: the trash tutorial, the roast citation, the thermometer folk-trick, the sock photograph. Cutting them further did not produce a turn, so they stayed out.
